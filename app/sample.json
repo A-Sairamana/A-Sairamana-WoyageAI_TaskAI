@@ -1,0 +1,20 @@
+{
+    "result": "success",
+    "message": "Follow-up questions generated.",
+    "data": {
+        "followups": [
+            {
+                "question": "What specific metrics did you use to measure reliability improvements?",
+                "rationale": "Understanding metrics helps gauge the effectiveness of the introduced changes."
+            },
+            {
+                "question": "Can you describe a challenge you faced while implementing these improvements?",
+                "rationale": "Exploring challenges reveals problem-solving skills and resilience."
+            },
+            {
+                "question": "How did you prioritize which improvements to implement first?",
+                "rationale": "Prioritization shows decision-making skills and understanding of impact."
+            }
+        ]
+    }
+}
